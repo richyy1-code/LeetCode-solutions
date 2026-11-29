@@ -24,9 +24,10 @@ class Solution:
         total = 0
         prev_value = 0
         for i in range(len(s)-1, -1, -1):
-            if romans[s[i]] >= prev_value:
-                total += romans[s[i]]
+            cur_value = romans[s[i]]
+            if cur_value >= prev_value:
+                total += cur_value
             else:
-                total -= romans[s[i]]
-            prev_value = romans[s[i]]
+                total -= cur_value
+            prev_value = cur_value
         return total
