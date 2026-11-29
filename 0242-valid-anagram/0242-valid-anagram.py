@@ -3,13 +3,9 @@ class Solution:
         if len(s) != len(t):
             return False
         count = {}
-        for char in s:
-            count[char] = count.get(char,0) + 1
-        for char in t:
-            if char in count:
-                count[char] -= 1
-            else:
-                return False
+        for a, b in zip(s, t):
+            count[a] = count.get(a,0) + 1
+            count[b] = count.get(b,0) - 1
         for value in count.values():
             if value != 0:
                 return False
