@@ -13,11 +13,8 @@ class Solution:
             if curr.val != val:
                 tail.next = curr
                 tail = tail.next
-                curr = curr.next
-            else:
-                curr = curr.next
-        if tail.next:
-            tail.next = None
+            curr = curr.next
+        tail.next = None
         return dummy.next
 
 
