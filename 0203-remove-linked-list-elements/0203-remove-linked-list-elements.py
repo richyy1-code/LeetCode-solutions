@@ -5,28 +5,35 @@
 #         self.next = next
 class Solution:
     def removeElements(self, head: ListNode | None, val: int) -> ListNode | None:
-        dummy = ListNode()
-        tail = dummy
-        curr = head
-        while curr:
-            if curr.val != val:
-                tail.next = curr
-                tail = tail.next
-            curr = curr.next
-        tail.next = None
-        return dummy.next
-            
-
-        # dummy = ListNode(0, head)
-        # prev = dummy
+        # dummy = ListNode()
+        # tail = dummy
         # curr = head
         # while curr:
-        #     if curr.val == val:
-        #         prev.next = curr.next
-        #     else:
-        #         prev = curr
+        #     if curr.val != val:
+        #         tail.next = curr
+        #         tail = tail.next
         #     curr = curr.next
+        # tail.next = None
         # return dummy.next
+
+        dummy = ListNode(0, head)
+        curr = head
+        prev = dummy
+
+        while curr:
+            if curr.val == val:
+                prev.next = curr.next
+            else:
+                prev = curr
+            curr = curr.next
+        return dummy.next
+
+                
+
+
+            
+
+        
 
 
         
