@@ -17,17 +17,16 @@ class Solution:
         # tail.next = None
         # return dummy.next
 
-        prev = None
+        dummy = ListNode(0, head)
+        prev = dummy
         curr = head
         while curr:
-            if curr.val == val and prev:
+            if curr.val == val:
                 prev.next = curr.next
-            elif curr.val == val:
-                head = curr.next
             else:
                 prev = curr
             curr = curr.next
-        return head
+        return dummy.next
 
 
         
