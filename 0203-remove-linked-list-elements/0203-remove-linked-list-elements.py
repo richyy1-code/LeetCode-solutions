@@ -7,7 +7,6 @@ class Solution:
     def removeElements(self, head: ListNode | None, val: int) -> ListNode | None:
         dummy = ListNode()
         tail = dummy
-
         curr = head
         while curr:
             if curr.val != val:
@@ -16,6 +15,7 @@ class Solution:
             curr = curr.next
         tail.next = None
         return dummy.next
+            
 
         # dummy = ListNode(0, head)
         # prev = dummy
