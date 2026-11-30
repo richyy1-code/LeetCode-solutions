@@ -5,9 +5,8 @@
 #         self.next = next
 class Solution:
     def reverseList(self, head: ListNode | None) -> ListNode | None:
-        prev = None
         curr = head
-
+        prev = None
         while curr:
             next_node = curr.next
             curr.next = prev
