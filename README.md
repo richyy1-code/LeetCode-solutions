@@ -39,6 +39,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0009-palindrome-number](https://github.com/richyy1-code/Leet/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/richyy1-code/Leet/tree/main/0013-roman-to-integer/) | Easy |
 | [0069-sqrtx](https://github.com/richyy1-code/Leet/tree/main/0069-sqrtx/) | Easy |
+| [0445-add-two-numbers-ii](https://github.com/richyy1-code/Leet/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/richyy1-code/Leet/tree/main/1884-egg-drop-with-2-eggs-and-n-floors/) | Medium |
 | [2582-pass-the-pillow](https://github.com/richyy1-code/Leet/tree/main/2582-pass-the-pillow/) | Easy |
 ## String
@@ -62,6 +63,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/richyy1-code/Leet/tree/main/0020-valid-parentheses/) | Easy |
+| [0445-add-two-numbers-ii](https://github.com/richyy1-code/Leet/tree/main/0445-add-two-numbers-ii/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -140,6 +142,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0160-intersection-of-two-linked-lists](https://github.com/richyy1-code/Leet/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/richyy1-code/Leet/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/richyy1-code/Leet/tree/main/0206-reverse-linked-list/) | Easy |
+| [0445-add-two-numbers-ii](https://github.com/richyy1-code/Leet/tree/main/0445-add-two-numbers-ii/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
