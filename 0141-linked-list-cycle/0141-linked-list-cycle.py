@@ -9,15 +9,11 @@ class Solution:
         #tortoise and hare/Floyd's cycle detection
         fast = head
         slow = fast
-        moves = 0
-        while fast:
-            if slow == fast and moves:
-                return True
-            if not fast.next or not fast.next.next:
-                return False
+        while fast and fast.next:
             slow = slow.next
             fast = fast.next.next
-            moves += 1
+            if slow == fast:
+                return True
         return False
         
             
