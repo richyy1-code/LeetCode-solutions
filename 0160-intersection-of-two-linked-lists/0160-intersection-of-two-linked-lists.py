@@ -18,27 +18,19 @@ class Solution:
             curr = curr.next
         if lengthA > lengthB:
             diff = lengthA - lengthB
-            longest = headA
-            shortest = headB
+            longer = headA
+            shorter = headB
         else:
             diff = lengthB - lengthA
-            longest = headB
-            shortest = headA
+            longer = headB
+            shorter = headA
         for i in range(diff):
-            longest = longest.next
-        while longest:
-            if longest is shortest:
-                return longest
-            longest = longest.next
-            shortest = shortest.next
-        return None
+            longer = longer.next
+        while longer is not shorter:
+            longer = longer.next
+            shorter = shorter.next
+        return longer
 
-        
-        
-        
-        
-        
-        
         # seen = set()
         # curr = headA
         # while curr:
