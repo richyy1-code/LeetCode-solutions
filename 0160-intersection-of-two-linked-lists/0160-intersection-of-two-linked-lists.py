@@ -9,14 +9,8 @@ class Solution:
         currA = headA
         currB = headB
         while currA is not currB:
-            if currA is None:
-                currA = headB
-                continue
-            if currB is None:
-                currB = headA
-                continue
-            currA = currA.next
-            currB = currB.next
+           currA = currA.next if currA else headB
+           currB = currB.next if currB else headA
         return currA
             
 
