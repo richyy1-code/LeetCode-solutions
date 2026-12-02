@@ -7,47 +7,20 @@ class Solution:
     def addTwoNumbers(self, l1: ListNode | None, l2: ListNode | None) -> ListNode | None:
         dummy = ListNode()
         tail = dummy
-        
-        curr1 = l1
-        curr2 = l2
-        rem = 0
-        while curr1 and curr2:
-            value = curr1.val + curr2.val + rem
-            tail.next = ListNode(value%10)
-            rem = 0
-            if value >= 10:
-                rem = 1           
+        carry = 0
+
+        while l1 or l2 or carry:
+            digit1 = l1.val if l1 else 0
+            digit2 = l2.val if l2 else 0
+
+            total = digit1 + digit2 + carry
+            carry = total//10
+            tail.next = ListNode(total%10)
             tail = tail.next
-            curr1 = curr1.next
-            curr2 = curr2.next     
-        while curr1:
-            value = curr1.val + rem
-            tail.next = ListNode(value%10)
-            rem = 0
-            if value >= 10:
-                rem = 1
-            tail = tail.next
-            curr1 = curr1.next
-        while curr2:
-            value = curr2.val + rem
-            tail.next = ListNode(value%10)
-            rem = 0
-            if value >= 10:
-                rem = 1
-            tail = tail.next
-            curr2 = curr2.next
-        if rem:
-            tail.next = ListNode(1)
+
+            l1 = l1.next if l1 else None
+            l2 = l2.next if l2 else None
         return dummy.next
-
-
-            
-
-        
-       
-       
-       
-       
        
         # a = 0
         # curr = l1
