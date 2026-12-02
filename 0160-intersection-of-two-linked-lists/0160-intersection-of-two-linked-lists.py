@@ -6,30 +6,47 @@
 
 class Solution:
     def getIntersectionNode(self, headA: ListNode, headB: ListNode) -> Optional[ListNode]:
-        lengthA = 0
-        lengthB = 0
-        curr = headA
-        while curr:
-            lengthA += 1
-            curr = curr.next
-        curr = headB
-        while curr:
-            lengthB += 1
-            curr = curr.next
-        if lengthA > lengthB:
-            diff = lengthA - lengthB
-            longer = headA
-            shorter = headB
-        else:
-            diff = lengthB - lengthA
-            longer = headB
-            shorter = headA
-        for i in range(diff):
-            longer = longer.next
-        while longer is not shorter:
-            longer = longer.next
-            shorter = shorter.next
-        return longer
+        currA = headA
+        currB = headB
+        while currA is not currB:
+            if currA is None:
+                currA = headB
+                continue
+            if currB is None:
+                currB = headA
+                continue
+            currA = currA.next
+            currB = currB.next
+        return currA
+            
+
+
+
+
+        # lengthA = 0
+        # lengthB = 0
+        # curr = headA
+        # while curr:
+        #     lengthA += 1
+        #     curr = curr.next
+        # curr = headB
+        # while curr:
+        #     lengthB += 1
+        #     curr = curr.next
+        # if lengthA > lengthB:
+        #     diff = lengthA - lengthB
+        #     longer = headA
+        #     shorter = headB
+        # else:
+        #     diff = lengthB - lengthA
+        #     longer = headB
+        #     shorter = headA
+        # for i in range(diff):
+        #     longer = longer.next
+        # while longer is not shorter:
+        #     longer = longer.next
+        #     shorter = shorter.next
+        # return longer
 
         # seen = set()
         # curr = headA
