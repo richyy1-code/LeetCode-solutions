@@ -6,12 +6,34 @@
 
 class Solution:
     def hasCycle(self, head: Optional[ListNode]) -> bool:
-        seen = set()
-        curr = head
-        while curr:
-            if curr in seen:
+        #tortoise and hare/Floyd's cycle detection
+        fast = head
+        slow = fast
+        moves = 0
+        while fast:
+            if slow == fast and moves:
                 return True
-            seen.add(curr)
-            curr = curr.next
+            if not fast.next or not fast.next.next:
+                return False
+            slow = slow.next
+            fast = fast.next.next
+            moves += 1
         return False
+        
+            
+
+
+
+
+
+        # seen = set()
+        # curr = head
+        # while curr:
+        #     if curr in seen:
+        #         return True
+        #     seen.add(curr)
+        #     curr = curr.next
+        # return False
+
+
         
