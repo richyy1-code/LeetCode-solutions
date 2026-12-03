@@ -13,16 +13,16 @@ class Solution:
         tail = dummy
         curr = head
 
-        seen = {None:None}
+        copy_of = {None:None}
         while curr:
             tail.next = Node(curr.val)
             tail = tail.next
-            seen[curr] = tail
+            copy_of[curr] = tail
             curr = curr.next
         curr = head
         copy = dummy.next
         while curr:
-            copy.random = seen[curr.random]
+            copy.random = copy_of[curr.random]
             copy = copy.next
             curr = curr.next
         return dummy.next
