@@ -13,7 +13,7 @@ class Solution:
         tail = dummy
         curr = head
 
-        seen = {}
+        seen = {None:None}
         while curr:
             tail.next = Node(curr.val)
             tail = tail.next
@@ -22,10 +22,7 @@ class Solution:
         curr = head
         copy = dummy.next
         while curr:
-            if curr.random is None:
-                copy.random = None
-            else:
-                copy.random = seen[curr.random]
+            copy.random = seen[curr.random]
             copy = copy.next
             curr = curr.next
         return dummy.next
