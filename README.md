@@ -41,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0013-roman-to-integer](https://github.com/richyy1-code/Leet/tree/main/0013-roman-to-integer/) | Easy |
 | [0069-sqrtx](https://github.com/richyy1-code/Leet/tree/main/0069-sqrtx/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/richyy1-code/Leet/tree/main/0445-add-two-numbers-ii/) | Medium |
+| [1344-angle-between-hands-of-a-clock](https://github.com/richyy1-code/Leet/tree/main/1344-angle-between-hands-of-a-clock/) | Medium |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/richyy1-code/Leet/tree/main/1884-egg-drop-with-2-eggs-and-n-floors/) | Medium |
 | [2582-pass-the-pillow](https://github.com/richyy1-code/Leet/tree/main/2582-pass-the-pillow/) | Easy |
 ## String
