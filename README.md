@@ -18,6 +18,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/richyy1-code/Leet/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/richyy1-code/Leet/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/richyy1-code/Leet/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0268-missing-number](https://github.com/richyy1-code/Leet/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/richyy1-code/Leet/tree/main/0283-move-zeroes/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -32,6 +33,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0141-linked-list-cycle](https://github.com/richyy1-code/Leet/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/richyy1-code/Leet/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0242-valid-anagram](https://github.com/richyy1-code/Leet/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/richyy1-code/Leet/tree/main/0268-missing-number/) | Easy |
 | [3941-password-strength](https://github.com/richyy1-code/Leet/tree/main/3941-password-strength/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -40,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0009-palindrome-number](https://github.com/richyy1-code/Leet/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/richyy1-code/Leet/tree/main/0013-roman-to-integer/) | Easy |
 | [0069-sqrtx](https://github.com/richyy1-code/Leet/tree/main/0069-sqrtx/) | Easy |
+| [0268-missing-number](https://github.com/richyy1-code/Leet/tree/main/0268-missing-number/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/richyy1-code/Leet/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [1344-angle-between-hands-of-a-clock](https://github.com/richyy1-code/Leet/tree/main/1344-angle-between-hands-of-a-clock/) | Medium |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/richyy1-code/Leet/tree/main/1884-egg-drop-with-2-eggs-and-n-floors/) | Medium |
@@ -87,6 +90,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/richyy1-code/Leet/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0069-sqrtx](https://github.com/richyy1-code/Leet/tree/main/0069-sqrtx/) | Easy |
+| [0268-missing-number](https://github.com/richyy1-code/Leet/tree/main/0268-missing-number/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -126,6 +130,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/richyy1-code/Leet/tree/main/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/richyy1-code/Leet/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/richyy1-code/Leet/tree/main/0268-missing-number/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -164,6 +169,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0190-reverse-bits](https://github.com/richyy1-code/Leet/tree/main/0190-reverse-bits/) | Easy |
+| [0268-missing-number](https://github.com/richyy1-code/Leet/tree/main/0268-missing-number/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
