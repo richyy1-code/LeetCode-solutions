@@ -6,13 +6,11 @@
 #         self.right = right
 class Solution:
     def invertTree(self, root: TreeNode | None) -> TreeNode | None:
-        def helper(root):
-            if not root:
-                return
-            root.left, root.right = root.right, root.left
-            helper(root.left)
-            helper(root.right)
-        helper(root)
+        if not root:
+            return 
+        root.left, root.right = root.right, root.left
+        self.invertTree(root.left)
+        self.invertTree(root.right)
         return root
         
 
