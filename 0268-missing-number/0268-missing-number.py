@@ -12,7 +12,7 @@ class Solution:
         #         return num
 
         n = len(nums)
-        return int((n*(n+1)/2)-sum(nums))
+        return (n*(n+1)//2)-sum(nums)
 
 
 
