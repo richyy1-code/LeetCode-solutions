@@ -6,9 +6,14 @@ class Solution:
         #         return i
         # return len(nums)
 
-        copies = set(nums)
-        for num in range(len(nums)+1):
-            if num not in copies:
-                return num
+        # copies = set(nums)
+        # for num in range(len(nums)+1):
+        #     if num not in copies:
+        #         return num
+
+        n = len(nums)
+        return int((n*(n+1)/2)-sum(nums))
+
+
 
         
