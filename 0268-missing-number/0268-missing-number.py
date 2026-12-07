@@ -14,12 +14,18 @@ class Solution:
         # n = len(nums)
         # return (n*(n+1)//2)-sum(nums)
 
-        result = 0
-        for x in range(len(nums)+1):
-            result ^= x
-        for num in nums:
-            result ^= num
+        # result = 0
+        # for x in range(len(nums)+1):
+        #     result ^= x
+        # for num in nums:
+        #     result ^= num
+        # return result
+
+        result = len(nums)
+        for i, num in enumerate(nums):
+            result ^= i ^ num
         return result
+        
 
 
 
