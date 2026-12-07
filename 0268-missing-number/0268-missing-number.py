@@ -11,8 +11,8 @@ class Solution:
         #     if num not in copies:
         #         return num
 
-        # n = len(nums)
-        # return (n*(n+1)//2)-sum(nums)
+        n = len(nums)
+        return (n*(n+1)//2)-sum(nums)
 
         # result = 0
         # for x in range(len(nums)+1):
@@ -21,10 +21,10 @@ class Solution:
         #     result ^= num
         # return result
 
-        result = len(nums)
-        for i, num in enumerate(nums):
-            result ^= i ^ num
-        return result
+        # result = len(nums)
+        # for i, num in enumerate(nums):
+        #     result ^= i ^ num
+        # return result
         
 
 
