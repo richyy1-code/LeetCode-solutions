@@ -11,8 +11,17 @@ class Solution:
         #     if num not in copies:
         #         return num
 
-        n = len(nums)
-        return (n*(n+1)//2)-sum(nums)
+        # n = len(nums)
+        # return (n*(n+1)//2)-sum(nums)
+
+        result = 0
+        for x in range(len(nums)+1):
+            result ^= x
+        for num in nums:
+            result ^= num
+        return result
+
+
 
 
 
