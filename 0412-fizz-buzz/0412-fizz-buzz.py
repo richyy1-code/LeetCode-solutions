@@ -1,17 +1,13 @@
 class Solution:
     def fizzBuzz(self, n: int) -> list[str]:
         answer = []
-        pairs = [[3,"Fizz"], [5,"Buzz"]]
+        rules = [(3,"Fizz"), (5,"Buzz")]
         for i in range(1,n+1):
             temp = ""
-            j=0
-            while j<len(pairs):
-                if i%pairs[j][0]==0:
-                    temp+=pairs[j][1]
-                j+=1
-            if not temp:
-                temp = str(i)
-            answer.append(temp)
+            for divisor, word in rules:
+                if i%divisor==0:
+                    temp+=word
+            answer.append(temp or str(i))
         return answer
 
 
