@@ -12,8 +12,7 @@ class Solution:
             carry = current_sum//10
             i-=1
             j-=1
-        result = result[::-1]
-        return ''.join(result)
+        return ''.join(reversed(result))
 
 
              
