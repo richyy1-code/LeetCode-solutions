@@ -1,17 +1,17 @@
 class Solution:
     def isPalindrome(self, x: int) -> bool:
-        # return str(x)==str(x)[::-1]
+        return str(x)==str(x)[::-1]
 
 
-        s = str(x)
-        left = 0
-        right = len(s) - 1
-        while right > left:
-            if s[right] != s[left]:
-                return False
-            right -= 1
-            left += 1
-        return True
+        # s = str(x)
+        # left = 0
+        # right = len(s) - 1
+        # while right > left:
+        #     if s[right] != s[left]:
+        #         return False
+        #     right -= 1
+        #     left += 1
+        # return True
 
         # if x < 0:
         #     return False
