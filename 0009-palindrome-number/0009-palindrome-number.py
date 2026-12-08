@@ -3,18 +3,16 @@ class Solution:
         if x < 0:
             return False
         div = 1
-        temp = x
-        while temp:
-            temp//=10
+        while x >= div:
             div*=10
-        div//=10
+        div/=10
         while x:
             if x%10 != x//div:
                 return False
             else:
-                x = x-(div*(x//div))
+                x %= div
                 x//=10
-                div//=100
+                div/=100
         return True
 
 
