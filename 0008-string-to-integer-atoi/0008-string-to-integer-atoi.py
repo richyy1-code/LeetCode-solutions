@@ -4,28 +4,24 @@ class Solution:
         if not s:
             return 0
         result = 0
-        negative = False
+        max_int = (2**31)-1
+        min_int = -2**31
+        sign = 1
+        i = 0
         if s[0] == '-':
-            s=s[1:]
-            negative = True
+            i += 1
+            sign = -1
         elif s[0]=='+':
-            s=s[1:]
-        for char in s:
-            if char.isdigit():
+            i += 1
+        for j in range(i,len(s)):
+            char = s[j]
+            if "0"<=char<="9":
                 char = int(char)
                 result = result * 10 + char
             else:
-                if negative:
-                    result *= -1
-                    return result if result>-2**31 else -2**31
-                else:
-                    return result if result<(2**31)-1 else (2**31)-1
-
-        if negative:
-            result *= -1
-            return result if result>-2**31 else -2**31
-        else:
-            return result if result<(2**31)-1 else (2**31)-1
+                break
+        result *= sign
+        return max(min_int, min(max_int, result))
 
 
         
