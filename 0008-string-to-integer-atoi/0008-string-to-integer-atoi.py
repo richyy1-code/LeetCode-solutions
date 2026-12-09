@@ -13,12 +13,15 @@ class Solution:
             sign = -1
         elif s[0]=='+':
             i += 1
+        limit = max_int if sign == 1 else -1*min_int
         for j in range(i,len(s)):
             char = s[j]
             if "0"<=char<="9":
                 char = int(char)
-                result = result * 10 + char
+                if result > (limit-char)//10:
+                    return sign * limit
+                else:
+                    result = result * 10 + char
             else:
                 break
-        result *= sign
-        return max(min_int, min(max_int, result))    
+        return result * sign  
