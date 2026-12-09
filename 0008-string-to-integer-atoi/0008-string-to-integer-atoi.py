@@ -1,6 +1,6 @@
 class Solution:
     def myAtoi(self, s: str) -> int:
-        s = s.strip()
+        s = s.lstrip()
         if not s:
             return 0
         result = 0
@@ -21,7 +21,4 @@ class Solution:
             else:
                 break
         result *= sign
-        return max(min_int, min(max_int, result))
-
-
-        
+        return max(min_int, min(max_int, result))    
