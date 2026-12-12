@@ -18,6 +18,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/richyy1-code/Leet/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/richyy1-code/Leet/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/richyy1-code/Leet/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0136-single-number](https://github.com/richyy1-code/Leet/tree/main/0136-single-number/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/richyy1-code/Leet/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0268-missing-number](https://github.com/richyy1-code/Leet/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/richyy1-code/Leet/tree/main/0283-move-zeroes/) | Easy |
@@ -179,6 +180,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0136-single-number](https://github.com/richyy1-code/Leet/tree/main/0136-single-number/) | Easy |
 | [0190-reverse-bits](https://github.com/richyy1-code/Leet/tree/main/0190-reverse-bits/) | Easy |
 | [0268-missing-number](https://github.com/richyy1-code/Leet/tree/main/0268-missing-number/) | Easy |
 ## Tree
