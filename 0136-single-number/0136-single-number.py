@@ -1,10 +1,19 @@
 class Solution:
     def singleNumber(self, nums: list[int]) -> int:
-        seen = set()
+        total = 0
         for num in nums:
-            if num in seen:
-                seen.remove(num)
-            else:
-                seen.add(num)
-        return list(seen)[0]
+            total ^= num
+        return total
+        
+        
+        
+        
+        
+        # seen = set()
+        # for num in nums:
+        #     if num in seen:
+        #         seen.remove(num)
+        #     else:
+        #         seen.add(num)
+        # return list(seen)[0]
         
