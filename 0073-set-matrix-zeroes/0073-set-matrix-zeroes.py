@@ -20,10 +20,10 @@ class Solution:
                     matrix[0][c] = 0
         for r in range(1,m):
             if matrix[r][0] == 0:
-                for c in range(n):
+                for c in range(1,n):
                     matrix[r][c]=0
             else:
-                for c in range(n):
+                for c in range(1,n):
                     if matrix[0][c] == 0:
                         matrix[r][c]=0
         if zero_first_r:
