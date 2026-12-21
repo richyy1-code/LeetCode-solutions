@@ -17,9 +17,8 @@ class Solution:
                 for c in range(len(matrix[r])):
                     matrix[r][c] = 0
             else:
-                if columns:
-                    for c in columns:
-                        matrix[r][c] = 0
+                for c in columns:
+                    matrix[r][c] = 0
                 
  
 
