@@ -10,20 +10,16 @@ class Solution:
         for r in range(len(matrix)):
             for c in range(len(matrix[r])):
                 if matrix[r][c] == 0:
-                    if r not in rows:
-                        for i in range(len(matrix[r])):
-                            if matrix[r][i] != 0:
-                                matrix[r][i] = float('inf')
-                        rows.add(r)
-                    if c not in columns:
-                        for i in range(len(matrix)):
-                            if matrix[i][c] != 0:
-                                matrix[i][c] = float('inf')
-                        columns.add(c)
+                    rows.add(r)
+                    columns.add(c)
         for r in range(len(matrix)):
-            for c in range(len(matrix[r])):
-                if matrix[r][c] == float('inf'):
+            if r in rows:
+                for c in range(len(matrix[r])):
                     matrix[r][c] = 0
+            else:
+                if columns:
+                    for c in columns:
+                        matrix[r][c] = 0
                 
  
 
