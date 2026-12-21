@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0014-longest-common-prefix](https://github.com/richyy1-code/Leet/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/richyy1-code/Leet/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/richyy1-code/Leet/tree/main/0027-remove-element/) | Easy |
+| [0048-rotate-image](https://github.com/richyy1-code/Leet/tree/main/0048-rotate-image/) | Medium |
 | [0049-group-anagrams](https://github.com/richyy1-code/Leet/tree/main/0049-group-anagrams/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/richyy1-code/Leet/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0118-pascals-triangle](https://github.com/richyy1-code/Leet/tree/main/0118-pascals-triangle/) | Easy |
@@ -44,6 +45,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0002-add-two-numbers](https://github.com/richyy1-code/Leet/tree/main/0002-add-two-numbers/) | Medium |
 | [0009-palindrome-number](https://github.com/richyy1-code/Leet/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/richyy1-code/Leet/tree/main/0013-roman-to-integer/) | Easy |
+| [0048-rotate-image](https://github.com/richyy1-code/Leet/tree/main/0048-rotate-image/) | Medium |
 | [0069-sqrtx](https://github.com/richyy1-code/Leet/tree/main/0069-sqrtx/) | Easy |
 | [0268-missing-number](https://github.com/richyy1-code/Leet/tree/main/0268-missing-number/) | Easy |
 | [0412-fizz-buzz](https://github.com/richyy1-code/Leet/tree/main/0412-fizz-buzz/) | Easy |
@@ -202,5 +204,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0048-rotate-image](https://github.com/richyy1-code/Leet/tree/main/0048-rotate-image/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/richyy1-code/Leet/tree/main/0073-set-matrix-zeroes/) | Medium |
 <!---LeetCode Topics End-->
