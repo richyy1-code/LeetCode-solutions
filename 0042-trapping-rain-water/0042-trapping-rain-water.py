@@ -3,23 +3,17 @@ class Solution:
         total = 0
         max_left = []
         s_left = 0
-        i = 0
-        while i < len(height):
+        for i in range(len(height)):
             s_left = max(s_left, height[i])
             max_left.append(s_left)
-            i+=1
-        max_right = []
+
+        max_right = [0]*len(height)
         s_right = 0
-        i = len(height)-1
-        while i>=0:
+        for i in range(len(height)-1, -1, -1):
             s_right = max(s_right, height[i])
-            max_right.append(s_right)
-            i-=1
-        max_right.reverse()
-        i = 1
-        while i < len(height)-1:
+            max_right[i] = s_right
+        for i in range(len(height)):
             total += min(max_left[i], max_right[i])-height[i]
-            i += 1
         return total    
 
 
