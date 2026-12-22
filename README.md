@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0238-product-of-array-except-self](https://github.com/richyy1-code/Leet/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0268-missing-number](https://github.com/richyy1-code/Leet/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/richyy1-code/Leet/tree/main/0283-move-zeroes/) | Easy |
+| [3718-smallest-missing-multiple-of-k](https://github.com/richyy1-code/Leet/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -40,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0160-intersection-of-two-linked-lists](https://github.com/richyy1-code/Leet/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0242-valid-anagram](https://github.com/richyy1-code/Leet/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/richyy1-code/Leet/tree/main/0268-missing-number/) | Easy |
+| [3718-smallest-missing-multiple-of-k](https://github.com/richyy1-code/Leet/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3941-password-strength](https://github.com/richyy1-code/Leet/tree/main/3941-password-strength/) | Medium |
 ## Math
 | Problem Name | Difficulty |
