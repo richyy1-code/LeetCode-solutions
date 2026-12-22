@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0027-remove-element](https://github.com/richyy1-code/Leet/tree/main/0027-remove-element/) | Easy |
 | [0048-rotate-image](https://github.com/richyy1-code/Leet/tree/main/0048-rotate-image/) | Medium |
 | [0049-group-anagrams](https://github.com/richyy1-code/Leet/tree/main/0049-group-anagrams/) | Medium |
+| [0054-spiral-matrix](https://github.com/richyy1-code/Leet/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/richyy1-code/Leet/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0118-pascals-triangle](https://github.com/richyy1-code/Leet/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/richyy1-code/Leet/tree/main/0119-pascals-triangle-ii/) | Easy |
@@ -128,6 +129,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/richyy1-code/Leet/tree/main/0054-spiral-matrix/) | Medium |
 | [0412-fizz-buzz](https://github.com/richyy1-code/Leet/tree/main/0412-fizz-buzz/) | Easy |
 | [0415-add-strings](https://github.com/richyy1-code/Leet/tree/main/0415-add-strings/) | Easy |
 | [2582-pass-the-pillow](https://github.com/richyy1-code/Leet/tree/main/2582-pass-the-pillow/) | Easy |
@@ -205,5 +207,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/richyy1-code/Leet/tree/main/0048-rotate-image/) | Medium |
+| [0054-spiral-matrix](https://github.com/richyy1-code/Leet/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/richyy1-code/Leet/tree/main/0073-set-matrix-zeroes/) | Medium |
 <!---LeetCode Topics End-->
