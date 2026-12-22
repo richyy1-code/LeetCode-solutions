@@ -6,8 +6,8 @@ class Solution:
         max_l = height[l]
         max_r = height[r]
         while l<r:
-            max_l = height[l] if height[l]>max_l else max_l
-            max_r = height[r] if height[r]>max_r else max_r
+            max_l = max(max_l, height[l])
+            max_r = max(max_r, height[r])
             if max_l < max_r:
                 total += max_l - height[l]
                 l+=1
