@@ -15,23 +15,12 @@ class Solution:
             s_right = max(s_right, height[i])
             max_right.append(s_right)
             i-=1
-        l, r = 0, len(height)-1
-        while l<r:
-            max_right[l], max_right[r] = max_right[r], max_right[l]
-            l+=1
-            r-=1
+        max_right.reverse()
         i = 1
         while i < len(height)-1:
             total += min(max_left[i], max_right[i])-height[i]
             i += 1
-        return total
-
-
-            
-
-
-
-
+        return total    
 
 
         # total = 0
