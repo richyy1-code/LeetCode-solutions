@@ -1,20 +1,36 @@
 class Solution:
     def trap(self, height: list[int]) -> int:
         total = 0
-        max_left = []
-        s_left = 0
-        for i in range(len(height)):
-            s_left = max(s_left, height[i])
-            max_left.append(s_left)
+        l = 0
+        r = len(height)-1
+        max_l = height[l]
+        max_r = height[r]
+        while l<r:
+            max_l = height[l] if height[l]>max_l else max_l
+            max_r = height[r] if height[r]>max_r else max_r
+            if max_l < max_r:
+                total += max_l - height[l]
+                l+=1
+            else:
+                total += max_r - height[r]
+                r-=1
+        return total
 
-        max_right = [0]*len(height)
-        s_right = 0
-        for i in range(len(height)-1, -1, -1):
-            s_right = max(s_right, height[i])
-            max_right[i] = s_right
-        for i in range(len(height)):
-            total += min(max_left[i], max_right[i])-height[i]
-        return total    
+        # total = 0
+        # max_left = []
+        # s_left = 0
+        # for i in range(len(height)):
+        #     s_left = max(s_left, height[i])
+        #     max_left.append(s_left)
+
+        # max_right = [0]*len(height)
+        # s_right = 0
+        # for i in range(len(height)-1, -1, -1):
+        #     s_right = max(s_right, height[i])
+        #     max_right[i] = s_right
+        # for i in range(len(height)):
+        #     total += min(max_left[i], max_right[i])-height[i]
+        # return total    
 
 
         # total = 0
