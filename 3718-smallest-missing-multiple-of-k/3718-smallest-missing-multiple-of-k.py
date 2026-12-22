@@ -1,8 +1,8 @@
 class Solution:
     def missingMultiple(self, nums: List[int], k: int) -> int:
-        result = k
-        while True:
-            if result not in nums:
-                return result
-            result+=k
+        s = set(nums)
+        res = k
+        while res in s:
+            res+=k
+        return res 
         
