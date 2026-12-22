@@ -1,16 +1,16 @@
 class Solution:
     def trap(self, height: list[int]) -> int:
         total = 0
-        max_left = [0]
-        s_left = height[0]
-        i = 1
+        max_left = []
+        s_left = 0
+        i = 0
         while i < len(height):
             s_left = max(s_left, height[i])
             max_left.append(s_left)
             i+=1
-        max_right = [0]
-        s_right = height[-1]
-        i = len(height)-2
+        max_right = []
+        s_right = 0
+        i = len(height)-1
         while i>=0:
             s_right = max(s_right, height[i])
             max_right.append(s_right)
