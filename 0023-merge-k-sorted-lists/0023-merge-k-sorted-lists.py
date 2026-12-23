@@ -6,21 +6,22 @@
 class Solution:
     def mergeKLists(self, lists: list[ListNode | None]) -> ListNode | None:
         if not lists:
-            return ListNode().next
+            return None
         curr = lists[0]
         for i in range(1,len(lists)):
             dummy = ListNode()
             tail = dummy
-            while curr and lists[i]:
-                if curr.val < lists[i].val:
+            pair = lists[i]
+            while curr and pair:
+                if curr.val < pair.val:
                     tail.next = curr
                     tail = tail.next
                     curr = curr.next
                 else:
-                    tail.next = lists[i]
+                    tail.next = pair
                     tail = tail.next
-                    lists[i] = lists[i].next
-            tail.next = curr if curr else lists[i]
+                    pair = pair.next
+            tail.next = curr if curr else pair
             curr = dummy.next
         return curr
 
