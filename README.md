@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0238-product-of-array-except-self](https://github.com/richyy1-code/Leet/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0268-missing-number](https://github.com/richyy1-code/Leet/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/richyy1-code/Leet/tree/main/0283-move-zeroes/) | Easy |
+| [0908-smallest-range-i](https://github.com/richyy1-code/Leet/tree/main/0908-smallest-range-i/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/richyy1-code/Leet/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -55,6 +56,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0412-fizz-buzz](https://github.com/richyy1-code/Leet/tree/main/0412-fizz-buzz/) | Easy |
 | [0415-add-strings](https://github.com/richyy1-code/Leet/tree/main/0415-add-strings/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/richyy1-code/Leet/tree/main/0445-add-two-numbers-ii/) | Medium |
+| [0908-smallest-range-i](https://github.com/richyy1-code/Leet/tree/main/0908-smallest-range-i/) | Easy |
 | [1344-angle-between-hands-of-a-clock](https://github.com/richyy1-code/Leet/tree/main/1344-angle-between-hands-of-a-clock/) | Medium |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/richyy1-code/Leet/tree/main/1884-egg-drop-with-2-eggs-and-n-floors/) | Medium |
 | [2582-pass-the-pillow](https://github.com/richyy1-code/Leet/tree/main/2582-pass-the-pillow/) | Easy |
