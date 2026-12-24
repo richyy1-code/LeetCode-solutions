@@ -25,10 +25,6 @@ class Solution:
 
 
 
-
-
-
-
         # if not lists:
         #     return None
         # curr = lists[0]
