@@ -4,27 +4,15 @@ class Solution:
         counts = {}
         for num in nums:
             counts[num] = counts.get(num, 0) + 1
-        min_k = []
+        freq_list = []
         for num, count in counts.items():
-            heapq.heappush(min_k, (count, num))
-            k-=1
-            if k==0:
-                break
-        for pair in min_k:
-            del counts[pair[1]]
-        for num, count in counts.items():
-            heapq.heappush(min_k, (count, num))
-            heapq.heappop(min_k)
+            freq_list.append((count*-1, num))
+        heapq.heapify(freq_list)
         res = []
-        for each in min_k:
-            res.append(each[1])
+        for _ in range(k):
+            res.append(heapq.heappop(freq_list)[1])
         return res
-        
-
-
-        
-
-
+    
         # counts = {}
         # for num in nums:
         #     counts[num] = counts.get(num, 0) + 1
