@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0238-product-of-array-except-self](https://github.com/richyy1-code/Leet/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0268-missing-number](https://github.com/richyy1-code/Leet/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/richyy1-code/Leet/tree/main/0283-move-zeroes/) | Easy |
+| [0347-top-k-frequent-elements](https://github.com/richyy1-code/Leet/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0908-smallest-range-i](https://github.com/richyy1-code/Leet/tree/main/0908-smallest-range-i/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/richyy1-code/Leet/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/richyy1-code/Leet/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
@@ -43,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0160-intersection-of-two-linked-lists](https://github.com/richyy1-code/Leet/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0242-valid-anagram](https://github.com/richyy1-code/Leet/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/richyy1-code/Leet/tree/main/0268-missing-number/) | Easy |
+| [0347-top-k-frequent-elements](https://github.com/richyy1-code/Leet/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/richyy1-code/Leet/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/richyy1-code/Leet/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3941-password-strength](https://github.com/richyy1-code/Leet/tree/main/3941-password-strength/) | Medium |
@@ -119,6 +121,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0004-median-of-two-sorted-arrays](https://github.com/richyy1-code/Leet/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0023-merge-k-sorted-lists](https://github.com/richyy1-code/Leet/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0190-reverse-bits](https://github.com/richyy1-code/Leet/tree/main/0190-reverse-bits/) | Easy |
+| [0347-top-k-frequent-elements](https://github.com/richyy1-code/Leet/tree/main/0347-top-k-frequent-elements/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -158,6 +161,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0049-group-anagrams](https://github.com/richyy1-code/Leet/tree/main/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/richyy1-code/Leet/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/richyy1-code/Leet/tree/main/0268-missing-number/) | Easy |
+| [0347-top-k-frequent-elements](https://github.com/richyy1-code/Leet/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/richyy1-code/Leet/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -231,6 +235,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/richyy1-code/Leet/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [0347-top-k-frequent-elements](https://github.com/richyy1-code/Leet/tree/main/0347-top-k-frequent-elements/) | Medium |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -239,4 +244,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/richyy1-code/Leet/tree/main/0023-merge-k-sorted-lists/) | Hard |
+## Bucket Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0347-top-k-frequent-elements](https://github.com/richyy1-code/Leet/tree/main/0347-top-k-frequent-elements/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0347-top-k-frequent-elements](https://github.com/richyy1-code/Leet/tree/main/0347-top-k-frequent-elements/) | Medium |
+## Quickselect
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0347-top-k-frequent-elements](https://github.com/richyy1-code/Leet/tree/main/0347-top-k-frequent-elements/) | Medium |
 <!---LeetCode Topics End-->
