@@ -18,6 +18,7 @@ class Solution:
                 tail = tail.next
             tail.next = l if l else r
             return dummy.next
+
         def mergeSort(llist):
             if not llist or not llist.next:
                 return llist
