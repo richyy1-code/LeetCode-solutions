@@ -57,6 +57,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0048-rotate-image](https://github.com/richyy1-code/Leet/tree/main/0048-rotate-image/) | Medium |
 | [0069-sqrtx](https://github.com/richyy1-code/Leet/tree/main/0069-sqrtx/) | Easy |
 | [0268-missing-number](https://github.com/richyy1-code/Leet/tree/main/0268-missing-number/) | Easy |
+| [0292-nim-game](https://github.com/richyy1-code/Leet/tree/main/0292-nim-game/) | Easy |
 | [0412-fizz-buzz](https://github.com/richyy1-code/Leet/tree/main/0412-fizz-buzz/) | Easy |
 | [0415-add-strings](https://github.com/richyy1-code/Leet/tree/main/0415-add-strings/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/richyy1-code/Leet/tree/main/0445-add-two-numbers-ii/) | Medium |
@@ -261,4 +262,24 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/richyy1-code/Leet/tree/main/0347-top-k-frequent-elements/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/richyy1-code/Leet/tree/main/0292-nim-game/) | Easy |
+## Minimax
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/richyy1-code/Leet/tree/main/0292-nim-game/) | Easy |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/richyy1-code/Leet/tree/main/0292-nim-game/) | Easy |
+## Nim Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/richyy1-code/Leet/tree/main/0292-nim-game/) | Easy |
+## Impartial Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/richyy1-code/Leet/tree/main/0292-nim-game/) | Easy |
 <!---LeetCode Topics End-->
