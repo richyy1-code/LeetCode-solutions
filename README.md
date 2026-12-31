@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0283-move-zeroes](https://github.com/richyy1-code/Leet/tree/main/0283-move-zeroes/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/richyy1-code/Leet/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0908-smallest-range-i](https://github.com/richyy1-code/Leet/tree/main/0908-smallest-range-i/) | Easy |
+| [0969-pancake-sorting](https://github.com/richyy1-code/Leet/tree/main/0969-pancake-sorting/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/richyy1-code/Leet/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/richyy1-code/Leet/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 ## Hash Table
@@ -111,6 +112,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0160-intersection-of-two-linked-lists](https://github.com/richyy1-code/Leet/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0283-move-zeroes](https://github.com/richyy1-code/Leet/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/richyy1-code/Leet/tree/main/0344-reverse-string/) | Easy |
+| [0969-pancake-sorting](https://github.com/richyy1-code/Leet/tree/main/0969-pancake-sorting/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -166,6 +168,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/richyy1-code/Leet/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/richyy1-code/Leet/tree/main/0268-missing-number/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/richyy1-code/Leet/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0969-pancake-sorting](https://github.com/richyy1-code/Leet/tree/main/0969-pancake-sorting/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/richyy1-code/Leet/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -179,6 +182,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/richyy1-code/Leet/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0969-pancake-sorting](https://github.com/richyy1-code/Leet/tree/main/0969-pancake-sorting/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
