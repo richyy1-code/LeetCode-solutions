@@ -1,7 +1,7 @@
 class Solution:
     def reverseVowels(self, s: str) -> str:
         l, r = 0, len(s)-1
-        vowels = {'a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U'}
+        vowels = set('aeiouAEIOU')
         chars = list(s)
         while l<r:
             if chars[l] not in vowels:
