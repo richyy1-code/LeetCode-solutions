@@ -3,9 +3,7 @@ class Solution:
         l, r = 0, len(height)-1
         best = 0
         while l<r:
-            w = r-l
-            h = min(height[l], height[r])
-            v = h*w
+            v = min(height[l], height[r]) * (r-l)
             if v > best: best = v
             if height[l] < height[r]:
                 l+=1
