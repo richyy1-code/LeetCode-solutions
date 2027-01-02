@@ -48,6 +48,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0268-missing-number](https://github.com/richyy1-code/Leet/tree/main/0268-missing-number/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/richyy1-code/Leet/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/richyy1-code/Leet/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/richyy1-code/Leet/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/richyy1-code/Leet/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3941-password-strength](https://github.com/richyy1-code/Leet/tree/main/3941-password-strength/) | Medium |
 ## Math
@@ -85,6 +86,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0345-reverse-vowels-of-a-string](https://github.com/richyy1-code/Leet/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/richyy1-code/Leet/tree/main/0412-fizz-buzz/) | Easy |
 | [0415-add-strings](https://github.com/richyy1-code/Leet/tree/main/0415-add-strings/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/richyy1-code/Leet/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [3941-password-strength](https://github.com/richyy1-code/Leet/tree/main/3941-password-strength/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
