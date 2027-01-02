@@ -82,6 +82,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0151-reverse-words-in-a-string](https://github.com/richyy1-code/Leet/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0242-valid-anagram](https://github.com/richyy1-code/Leet/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/richyy1-code/Leet/tree/main/0344-reverse-string/) | Easy |
+| [0345-reverse-vowels-of-a-string](https://github.com/richyy1-code/Leet/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/richyy1-code/Leet/tree/main/0412-fizz-buzz/) | Easy |
 | [0415-add-strings](https://github.com/richyy1-code/Leet/tree/main/0415-add-strings/) | Easy |
 | [3941-password-strength](https://github.com/richyy1-code/Leet/tree/main/3941-password-strength/) | Medium |
@@ -114,6 +115,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/richyy1-code/Leet/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/richyy1-code/Leet/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/richyy1-code/Leet/tree/main/0344-reverse-string/) | Easy |
+| [0345-reverse-vowels-of-a-string](https://github.com/richyy1-code/Leet/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0969-pancake-sorting](https://github.com/richyy1-code/Leet/tree/main/0969-pancake-sorting/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
